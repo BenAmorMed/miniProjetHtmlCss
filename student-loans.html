@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISAAS - Mes Emprunts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>ISAAS</h1>
+                <p>Institut Supérieur d'Administration et d'Audit Scolaire - Espace Étudiant</p>
+            </div>
+            <div class="user-info">
+                <span id="userName">Ahmed Ben Foulen</span>
+                <button class="logout-btn" onclick="logout()">Déconnexion</button>
+            </div>
+        </header>
+
+        <div class="main-wrapper">
+            <!-- Sidebar Navigation -->
+            <nav class="sidebar">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Tableau de bord</a></li>
+                    <li><a href="student-courses.html" class="nav-link">Mes cours</a></li>
+                    <li><a href="student-schedule.html" class="nav-link">Mon emploi du temps</a></li>
+                    <li><a href="student-actualites.html" class="nav-link">Mes actualités</a></li>
+                    <li><a href="student-loans.html" class="nav-link active">Mes emprunts</a></li>
+                    <li><a href="student-profil.html" class="nav-link">Mon profil</a></li>
+                </ul>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="content">
+                <h2>Mes emprunts - Bibliothèque</h2>
+                <p class="page-subtitle">Livres actuellement empruntés</p>
+
+                <div class="loans-container">
+                    <div class="loan-item">
+                        <img src="https://via.placeholder.com/80" alt="Couverture du livre" class="book-cover">
+                        <div class="loan-details">
+                            <h3>Introduction à l'algorithmique</h3>
+                            <p><strong>Auteur:</strong> Thomas H. Cormen</p>
+                            <p><strong>Date d'emprunt:</strong> 01 décembre 2025</p>
+                            <p><strong>Date de retour prévue:</strong> 15 décembre 2025</p>
+                            <p><strong>Statut:</strong> <span class="status-active">En cours</span></p>
+                        </div>
+                    </div>
+
+                    <div class="loan-item">
+                        <img src="https://via.placeholder.com/80" alt="Couverture du livre" class="book-cover">
+                        <div class="loan-details">
+                            <h3>Principes de gestion</h3>
+                            <p><strong>Auteur:</strong> Henry Fayol</p>
+                            <p><strong>Date d'emprunt:</strong> 25 novembre 2025</p>
+                            <p><strong>Date de retour prévue:</strong> 10 décembre 2025</p>
+                            <p><strong>Statut:</strong> <span class="status-active">En cours</span></p>
+                        </div>
+                    </div>
+
+                    <div class="loan-item">
+                        <img src="https://via.placeholder.com/80" alt="Couverture du livre" class="book-cover">
+                        <div class="loan-details">
+                            <h3>Droit civil tunisien</h3>
+                            <p><strong>Auteur:</strong> Mohamed Ali Ben Slimene</p>
+                            <p><strong>Date d'emprunt:</strong> 20 novembre 2025</p>
+                            <p><strong>Date de retour effective:</strong> 02 décembre 2025</p>
+                            <p><strong>Statut:</strong> <span class="status-returned">Retourné</span></p>
+                        </div>
+                    </div>
+
+                    <div class="loan-item">
+                        <img src="https://via.placeholder.com/80" alt="Couverture du livre" class="book-cover">
+                        <div class="loan-details">
+                            <h3>Chimie générale</h3>
+                            <p><strong>Auteur:</strong> Raymond Chang</p>
+                            <p><strong>Date d'emprunt:</strong> 15 novembre 2025</p>
+                            <p><strong>Date de retour effective:</strong> 25 novembre 2025</p>
+                            <p><strong>Statut:</strong> <span class="status-returned">Retourné</span></p>
+                        </div>
+                    </div>
+
+                    <div class="loan-item">
+                        <img src="https://via.placeholder.com/80" alt="Couverture du livre" class="book-cover">
+                        <div class="loan-details">
+                            <h3>Physique quantique</h3>
+                            <p><strong>Auteur:</strong> David J. Griffiths</p>
+                            <p><strong>Date d'emprunt:</strong> 10 novembre 2025</p>
+                            <p><strong>Date de retour effective:</strong> 20 novembre 2025</p>
+                            <p><strong>Statut:</strong> <span class="status-returned">Retourné</span></p>
+                        </div>
+                    </div>
+
+                    <div class="loan-item">
+                        <img src="https://via.placeholder.com/80" alt="Couverture du livre" class="book-cover">
+                        <div class="loan-details">
+                            <h3>Mathématiques discrètes</h3>
+                            <p><strong>Auteur:</strong> Kenneth H. Rosen</p>
+                            <p><strong>Date d'emprunt:</strong> 28 novembre 2025</p>
+                            <p><strong>Date de retour prévue:</strong> 12 décembre 2025</p>
+                            <p><strong>Statut:</strong> <span class="status-active">En cours</span></p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 ISAAS - Institut Supérieur d'Administration et d'Audit Scolaire. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

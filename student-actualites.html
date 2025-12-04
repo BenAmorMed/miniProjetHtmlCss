@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISAAS - Mes Actualités</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>ISAAS</h1>
+                <p>Institut Supérieur d'Administration et d'Audit Scolaire - Espace Étudiant</p>
+            </div>
+            <div class="user-info">
+                <span id="userName">Ahmed Ben Foulen</span>
+                <button class="logout-btn" onclick="logout()">Déconnexion</button>
+            </div>
+        </header>
+
+        <div class="main-wrapper">
+            <!-- Sidebar Navigation -->
+            <nav class="sidebar">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Tableau de bord</a></li>
+                    <li><a href="student-courses.html" class="nav-link">Mes cours</a></li>
+                    <li><a href="student-schedule.html" class="nav-link">Mon emploi du temps</a></li>
+                    <li><a href="student-actualites.html" class="nav-link active">Mes actualités</a></li>
+                    <li><a href="student-loans.html" class="nav-link">Mes emprunts</a></li>
+                    <li><a href="student-profil.html" class="nav-link">Mon profil</a></li>
+                </ul>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="content">
+                <h2>Mes actualités</h2>
+                <p class="page-subtitle">Informations importantes de la semaine</p>
+
+                <div class="news-container">
+                    <div class="news-item">
+                        <h3>Examen de Mathématiques</h3>
+                        <p class="date">Jeudi 5 décembre 2025</p>
+                        <p><strong>Salle:</strong> A102</p>
+                        <p><strong>Horaire:</strong> 08:00 - 10:00</p>
+                        <p>Durée: 2 heures. Les calculatrices scientifiques sont autorisées. Les formulaires doivent être apportés.</p>
+                        <span class="badge badge-exam">Examen</span>
+                    </div>
+
+                    <div class="news-item">
+                        <h3>Devoir d'Informatique à rendre</h3>
+                        <p class="date">Vendredi 6 décembre 2025</p>
+                        <p><strong>Matière:</strong> Informatique</p>
+                        <p><strong>Mode de remise:</strong> Plateforme en ligne</p>
+                        <p>Sujet: Les structures de données. Veuillez soumettre votre projet avant 23h59 sur la plateforme.</p>
+                        <span class="badge badge-assignment">Devoir</span>
+                    </div>
+
+                    <div class="news-item">
+                        <h3>Projet de groupe en Gestion</h3>
+                        <p class="date">Dimanche 8 décembre 2025</p>
+                        <p><strong>Salle de présentation:</strong> Amphi C</p>
+                        <p><strong>Horaire:</strong> 14:00 - 18:00</p>
+                        <p>Présentation des projets de groupe. Chaque groupe dispose de 15 minutes pour la présentation et 5 minutes pour les questions.</p>
+                        <span class="badge badge-project">Projet</span>
+                    </div>
+
+                    <div class="news-item">
+                        <h3>Réunion de classe</h3>
+                        <p class="date">Mercredi 4 décembre 2025</p>
+                        <p><strong>Salle:</strong> Salle polyvalente</p>
+                        <p><strong>Horaire:</strong> 12:30 - 13:30</p>
+                        <p>Réunion avec le délégué de classe pour discuter des problèmes pédagogiques et des améliorations à apporter.</p>
+                        <span class="badge badge-meeting">Réunion</span>
+                    </div>
+
+                    <div class="news-item">
+                        <h3>Séance TP supplémentaire de Chimie</h3>
+                        <p class="date">Samedi 7 décembre 2025</p>
+                        <p><strong>Salle:</strong> Laboratoire D101</p>
+                        <p><strong>Horaire:</strong> 10:00 - 12:00</p>
+                        <p>Séance optionnelle pour les étudiants qui ont besoin de rattraper la séance précédente.</p>
+                        <span class="badge badge-lab">TP</span>
+                    </div>
+
+                    <div class="news-item">
+                        <h3>Résultats des partiels disponibles</h3>
+                        <p class="date">Lundi 2 décembre 2025</p>
+                        <p>Les résultats des partiels de novembre sont maintenant disponibles sur la plateforme. Consultez votre compte.</p>
+                        <span class="badge badge-result">Résultats</span>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 ISAAS - Institut Supérieur d'Administration et d'Audit Scolaire. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

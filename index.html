@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISAAS - Espace Étudiant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>ISAAS</h1>
+                <p>Institut Supérieur d'Administration et d'Audit Scolaire - Espace Étudiant</p>
+            </div>
+            <div class="user-info">
+                <span id="userName">Ahmed Ben Foulen</span>
+                <button class="logout-btn" onclick="logout()">Déconnexion</button>
+            </div>
+        </header>
+
+        <div class="main-wrapper">
+            <!-- Sidebar Navigation -->
+            <nav class="sidebar">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active">Tableau de bord</a></li>
+                    <li><a href="student-courses.html" class="nav-link">Mes cours</a></li>
+                    <li><a href="student-schedule.html" class="nav-link">Mon emploi du temps</a></li>
+                    <li><a href="student-actualites.html" class="nav-link">Mes actualités</a></li>
+                    <li><a href="student-loans.html" class="nav-link">Mes emprunts</a></li>
+                    <li><a href="student-profil.html" class="nav-link">Mon profil</a></li>
+                </ul>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="content">
+                <!-- Page: Tableau de bord -->
+                <h2>Tableau de bord</h2>
+                <div class="dashboard-container">
+                    <div class="welcome-box">
+                        <h3>Bienvenue Ahmed Ben Foulen</h3>
+                        <p>Vous êtes connecté à votre espace étudiant.</p>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <h4>Cours suivis</h4>
+                            <p class="stat-number">8</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4>Crédits validés</h4>
+                            <p class="stat-number">45</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4>Livres empruntés</h4>
+                            <p class="stat-number">3</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 ISAAS - Institut Supérieur d'Administration et d'Audit Scolaire. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISAAS - Mon Profil</title>
+    <link rel="stylesheet" href="teacher-styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>ISAAS</h1>
+                <p>Institut Supérieur d'Administration et d'Audit Scolaire - Espace Enseignant</p>
+            </div>
+            <div class="user-info">
+                <span id="userName">Taher Ben Foulen</span>
+                <button class="logout-btn" onclick="logout()">Déconnexion</button>
+            </div>
+        </header>
+
+        <div class="main-wrapper">
+            <!-- Sidebar Navigation -->
+            <nav class="sidebar">
+                <ul class="nav-menu">
+                    <li><a href="teacher-dashboard.html" class="nav-link">Tableau de bord</a></li>
+                    <li><a href="teacher-actualites.html" class="nav-link">Mes actualités</a></li>
+                    <li><a href="teacher-emploi.html" class="nav-link">Mon emploi du temps</a></li>
+                    
+                    <!-- Submenu for Enseignement -->
+                    <li class="nav-item-with-submenu">
+                        <a href="#" class="nav-link" onclick="toggleSubmenu(event)">Enseignement</a>
+                        <ul class="submenu">
+                            <li><a href="teacher-matieres.html" class="nav-link">Mes matières</a></li>
+                            <li><a href="teacher-groupes.html" class="nav-link">Mes groupes</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="teacher-profil.html" class="nav-link active">Mon profil</a></li>
+                </ul>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="content">
+                <h2>Mon profil</h2>
+
+                <div class="profile-container">
+                    <div class="profile-header">
+                        <img src="https://via.placeholder.com/120" alt="Photo de profil" class="profile-pic">
+                        <div class="profile-intro">
+                            <h3>Taher Ben Foulen</h3>
+                            <p>Enseignant - Spécialité: Mathématiques et Informatique</p>
+                        </div>
+                    </div>
+
+                    <div class="profile-details">
+                        <div class="detail-group">
+                            <h4>Informations personnelles</h4>
+                            <p><strong>Prénom:</strong> Taher</p>
+                            <p><strong>Nom:</strong> Ben Foulen</p>
+                            <p><strong>Spécialité:</strong> Mathématiques et Informatique</p>
+                            <p><strong>Titre:</strong> Professeur</p>
+                            <p><strong>Email:</strong> taher.benfoulen@isaas.tn</p>
+                            <p><strong>Téléphone:</strong> +216 98 765 432</p>
+                            <p><strong>Adresse:</strong> 456 Rue de la Liberté, Tunis</p>
+                        </div>
+
+                        <div class="detail-group">
+                            <h4>Informations professionnelles</h4>
+                            <p><strong>Département:</strong> Sciences</p>
+                            <p><strong>Ancienneté:</strong> 8 ans</p>
+                            <p><strong>Nombre de cours:</strong> 4</p>
+                            <p><strong>Nombre de groupes:</strong> 5</p>
+                            <p><strong>Total d'heures:</strong> 270h</p>
+                            <p><strong>Diplôme:</strong> Doctorat en Mathématiques</p>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="btn btn-primary" onclick="editProfile()">Modifier mes informations</button>
+                            <button class="btn btn-secondary" onclick="changePassword()">Changer mon mot de passe</button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 ISAAS - Institut Supérieur d'Administration et d'Audit Scolaire. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    <script src="teacher-script.js"></script>
+</body>
+</html>

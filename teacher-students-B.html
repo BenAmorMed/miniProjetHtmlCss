@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISAAS - Liste des étudiants - Groupe B</title>
+    <link rel="stylesheet" href="teacher-styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>ISAAS</h1>
+                <p>Institut Supérieur d'Administration et d'Audit Scolaire - Espace Enseignant</p>
+            </div>
+            <div class="user-info">
+                <span id="userName">Taher Ben Foulen</span>
+                <button class="logout-btn" onclick="logout()">Déconnexion</button>
+            </div>
+        </header>
+
+        <div class="main-wrapper">
+            <!-- Sidebar Navigation -->
+            <nav class="sidebar">
+                <ul class="nav-menu">
+                    <li><a href="teacher-dashboard.html" class="nav-link">Tableau de bord</a></li>
+                    <li><a href="teacher-actualites.html" class="nav-link">Mes actualités</a></li>
+                    <li><a href="teacher-emploi.html" class="nav-link">Mon emploi du temps</a></li>
+                    
+                    <!-- Submenu for Enseignement -->
+                    <li class="nav-item-with-submenu">
+                        <a href="#" class="nav-link" onclick="toggleSubmenu(event)">Enseignement</a>
+                        <ul class="submenu">
+                            <li><a href="teacher-matieres.html" class="nav-link">Mes matières</a></li>
+                            <li><a href="teacher-groupes.html" class="nav-link active">Mes groupes</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="teacher-profil.html" class="nav-link">Mon profil</a></li>
+                </ul>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="content">
+                <h2>Liste des étudiants - Groupe B</h2>
+                <p class="page-subtitle">Niveau L2 - 32 étudiants</p>
+
+                <div class="students-list">
+                    <div class="student-card">
+                        <img src="https://via.placeholder.com/100" alt="Photo étudiant" class="student-photo">
+                        <div class="student-info">
+                            <h4>Sara Louati</h4>
+                            <p><strong>Date de naissance:</strong> 10 février 2003</p>
+                            <p><strong>Email:</strong> sara.louati@isaas.tn</p>
+                        </div>
+                    </div>
+
+                    <div class="student-card">
+                        <img src="https://via.placeholder.com/100" alt="Photo étudiant" class="student-photo">
+                        <div class="student-info">
+                            <h4>Youssef Romdhani</h4>
+                            <p><strong>Date de naissance:</strong> 28 avril 2003</p>
+                            <p><strong>Email:</strong> youssef.romdhani@isaas.tn</p>
+                        </div>
+                    </div>
+
+                    <div class="student-card">
+                        <img src="https://via.placeholder.com/100" alt="Photo étudiant" class="student-photo">
+                        <div class="student-info">
+                            <h4>Nesrine Gharbi</h4>
+                            <p><strong>Date de naissance:</strong> 14 août 2003</p>
+                            <p><strong>Email:</strong> nesrine.gharbi@isaas.tn</p>
+                        </div>
+                    </div>
+
+                    <div class="student-card">
+                        <img src="https://via.placeholder.com/100" alt="Photo étudiant" class="student-photo">
+                        <div class="student-info">
+                            <h4>Hamdi Kouki</h4>
+                            <p><strong>Date de naissance:</strong> 03 juin 2003</p>
+                            <p><strong>Email:</strong> hamdi.kouki@isaas.tn</p>
+                        </div>
+                    </div>
+
+                    <div class="student-card">
+                        <img src="https://via.placeholder.com/100" alt="Photo étudiant" class="student-photo">
+                        <div class="student-info">
+                            <h4>Amina Baccar</h4>
+                            <p><strong>Date de naissance:</strong> 21 janvier 2003</p>
+                            <p><strong>Email:</strong> amina.baccar@isaas.tn</p>
+                        </div>
+                    </div>
+
+                    <div class="student-card">
+                        <img src="https://via.placeholder.com/100" alt="Photo étudiant" class="student-photo">
+                        <div class="student-info">
+                            <h4>Rami Zaouali</h4>
+                            <p><strong>Date de naissance:</strong> 17 juillet 2003</p>
+                            <p><strong>Email:</strong> rami.zaouali@isaas.tn</p>
+                        </div>
+                    </div>
+
+                    <div class="student-card">
+                        <img src="https://via.placeholder.com/100" alt="Photo étudiant" class="student-photo">
+                        <div class="student-info">
+                            <h4>Rim Rejeb</h4>
+                            <p><strong>Date de naissance:</strong> 09 mars 2003</p>
+                            <p><strong>Email:</strong> rim.rejeb@isaas.tn</p>
+                        </div>
+                    </div>
+
+                    <div class="student-card">
+                        <img src="https://via.placeholder.com/100" alt="Photo étudiant" class="student-photo">
+                        <div class="student-info">
+                            <h4>Taha Cherif</h4>
+                            <p><strong>Date de naissance:</strong> 31 octobre 2002</p>
+                            <p><strong>Email:</strong> taha.cherif@isaas.tn</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="back-button">
+                    <a href="teacher-groupes.html" class="btn btn-secondary">Retour aux groupes</a>
+                </div>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 ISAAS - Institut Supérieur d'Administration et d'Audit Scolaire. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    <script src="teacher-script.js"></script>
+</body>
+</html>

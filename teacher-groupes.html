@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISAAS - Mes Groupes</title>
+    <link rel="stylesheet" href="teacher-styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>ISAAS</h1>
+                <p>Institut Supérieur d'Administration et d'Audit Scolaire - Espace Enseignant</p>
+            </div>
+            <div class="user-info">
+                <span id="userName">Taher Ben Foulen</span>
+                <button class="logout-btn" onclick="logout()">Déconnexion</button>
+            </div>
+        </header>
+
+        <div class="main-wrapper">
+            <!-- Sidebar Navigation -->
+            <nav class="sidebar">
+                <ul class="nav-menu">
+                    <li><a href="teacher-dashboard.html" class="nav-link">Tableau de bord</a></li>
+                    <li><a href="teacher-actualites.html" class="nav-link">Mes actualités</a></li>
+                    <li><a href="teacher-emploi.html" class="nav-link">Mon emploi du temps</a></li>
+                    
+                    <!-- Submenu for Enseignement -->
+                    <li class="nav-item-with-submenu">
+                        <a href="#" class="nav-link" onclick="toggleSubmenu(event)">Enseignement</a>
+                        <ul class="submenu">
+                            <li><a href="teacher-matieres.html" class="nav-link">Mes matières</a></li>
+                            <li><a href="teacher-groupes.html" class="nav-link active">Mes groupes</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="teacher-profil.html" class="nav-link">Mon profil</a></li>
+                </ul>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="content">
+                <h2>Mes groupes</h2>
+                <p class="page-subtitle">Liste des différents groupes enseignés</p>
+
+                <div class="groups-container">
+                    <div class="group-item">
+                        <h3>Groupe A</h3>
+                        <p><strong>Niveau:</strong> L1</p>
+                        <p><strong>Nombre d'étudiants:</strong> 35</p>
+                        <p><strong>Matières enseignées:</strong> Mathématiques, Droit</p>
+                        <button class="btn btn-view" onclick="window.location.href='teacher-students-A.html'">Voir les étudiants</button>
+                    </div>
+
+                    <div class="group-item">
+                        <h3>Groupe B</h3>
+                        <p><strong>Niveau:</strong> L2</p>
+                        <p><strong>Nombre d'étudiants:</strong> 32</p>
+                        <p><strong>Matières enseignées:</strong> Mathématiques, Informatique, Gestion</p>
+                        <button class="btn btn-view" onclick="window.location.href='teacher-students-B.html'">Voir les étudiants</button>
+                    </div>
+
+                    <div class="group-item">
+                        <h3>Groupe C</h3>
+                        <p><strong>Niveau:</strong> L2</p>
+                        <p><strong>Nombre d'étudiants:</strong> 28</p>
+                        <p><strong>Matières enseignées:</strong> Informatique, Mathématiques</p>
+                        <button class="btn btn-view" onclick="window.location.href='teacher-students-C.html'">Voir les étudiants</button>
+                    </div>
+
+                    <div class="group-item">
+                        <h3>Groupe D</h3>
+                        <p><strong>Niveau:</strong> L3</p>
+                        <p><strong>Nombre d'étudiants:</strong> 30</p>
+                        <p><strong>Matières enseignées:</strong> Gestion, Droit</p>
+                        <button class="btn btn-view" onclick="window.location.href='teacher-students-D.html'">Voir les étudiants</button>
+                    </div>
+
+                    <div class="group-item">
+                        <h3>Groupe E</h3>
+                        <p><strong>Niveau:</strong> L3</p>
+                        <p><strong>Nombre d'étudiants:</strong> 33</p>
+                        <p><strong>Matières enseignées:</strong> Informatique, Mathématiques</p>
+                        <button class="btn btn-view" onclick="window.location.href='teacher-students-E.html'">Voir les étudiants</button>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 ISAAS - Institut Supérieur d'Administration et d'Audit Scolaire. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    <script src="teacher-script.js"></script>
+</body>
+</html>
