@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISAAS - Mon Emploi du Temps</title>
+    <link rel="stylesheet" href="teacher-styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>ISAAS</h1>
+                <p>Institut Supérieur d'Administration et d'Audit Scolaire - Espace Enseignant</p>
+            </div>
+            <div class="user-info">
+                <span id="userName">Taher Ben Foulen</span>
+                <a href="login-new.html" class="logout-btn">Déconnexion</a>
+            </div>
+        </header>
+
+        <div class="main-wrapper">
+            <!-- Sidebar Navigation -->
+            <nav class="sidebar">
+                <ul class="nav-menu">
+                    <li><a href="teacher-dashboard.html" class="nav-link">Tableau de bord</a></li>
+                    <li><a href="teacher-actualites.html" class="nav-link">Mes actualités</a></li>
+                    <li><a href="teacher-emploi.html" class="nav-link active">Mon emploi du temps</a></li>
+                    
+                    <!-- Submenu for Enseignement -->
+                    <li class="nav-item-with-submenu">
+                        <a href="#" class="nav-link">Enseignement</a>
+                        <ul class="submenu">
+                            <li><a href="teacher-matieres.html" class="nav-link">Mes matières</a></li>
+                            <li><a href="teacher-groupes.html" class="nav-link">Mes groupes</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="teacher-profil.html" class="nav-link">Mon profil</a></li>
+                </ul>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="content">
+                <h2>Mon emploi du temps</h2>
+                <p class="page-subtitle">Emploi du temps hebdomadaire</p>
+
+                <div class="schedule-container">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Jour</th>
+                                <th>08:00 - 10:00</th>
+                                <th>10:00 - 12:00</th>
+                                <th>14:00 - 16:00</th>
+                                <th>16:00 - 18:00</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Lundi</strong></td>
+                                <td>
+                                    <div class="schedule-item course">Mathématiques - Gr. A</div>
+                                </td>
+                                <td>
+                                    <div class="schedule-item td">Mathématiques TD - Gr. B</div>
+                                </td>
+                                <td>-</td>
+                                <td>-</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Mardi</strong></td>
+                                <td>
+                                    <div class="schedule-item tp">Informatique TP - Gr. C</div>
+                                </td>
+                                <td>
+                                    <div class="schedule-item course">Gestion - Gr. D</div>
+                                </td>
+                                <td>-</td>
+                                <td>-</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Mercredi</strong></td>
+                                <td>-</td>
+                                <td>
+                                    <div class="schedule-item course">Droit - Gr. A</div>
+                                </td>
+                                <td>
+                                    <div class="schedule-item td">Mathématiques TD - Gr. C</div>
+                                </td>
+                                <td>-</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Jeudi</strong></td>
+                                <td>
+                                    <div class="schedule-item course">Mathématiques - Gr. B</div>
+                                </td>
+                                <td>
+                                    <div class="schedule-item course">Informatique - Gr. A</div>
+                                </td>
+                                <td>
+                                    <div class="schedule-item tp">Informatique TP - Gr. E</div>
+                                </td>
+                                <td>-</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vendredi</strong></td>
+                                <td>
+                                    <div class="schedule-item course">Gestion - Gr. B</div>
+                                </td>
+                                <td>
+                                    <div class="schedule-item td">Gestion TD - Gr. C</div>
+                                </td>
+                                <td>-</td>
+                                <td>-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="legend">
+                    <span><span class="legend-item course"></span> Cours</span>
+                    <span><span class="legend-item td"></span> TD (Travaux Dirigés)</span>
+                    <span><span class="legend-item tp"></span> TP (Travaux Pratiques)</span>
+                </div>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 ISAAS - Institut Supérieur d'Administration et d'Audit Scolaire. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    </body>
+</html>

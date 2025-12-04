@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISAAS - Mon Profil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>ISAAS</h1>
+                <p>Institut Supérieur d'Administration et d'Audit Scolaire - Espace Étudiant</p>
+            </div>
+            <div class="user-info">
+                <span id="userName">Ahmed Ben Foulen</span>
+                <a href="login-new.html" class="logout-btn">Déconnexion</a>
+            </div>
+        </header>
+
+        <div class="main-wrapper">
+            <!-- Sidebar Navigation -->
+            <nav class="sidebar">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Tableau de bord</a></li>
+                    <li><a href="student-courses.html" class="nav-link">Mes cours</a></li>
+                    <li><a href="student-schedule.html" class="nav-link">Mon emploi du temps</a></li>
+                    <li><a href="student-actualites.html" class="nav-link">Mes actualités</a></li>
+                    <li><a href="student-loans.html" class="nav-link">Mes emprunts</a></li>
+                    <li><a href="student-profil.html" class="nav-link active">Mon profil</a></li>
+                </ul>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="content">
+                <h2>Mon profil</h2>
+
+                <div class="profile-container">
+                    <div class="profile-header">
+                        <img src="https://via.placeholder.com/120" alt="Photo de profil" class="profile-pic">
+                        <div class="profile-intro">
+                            <h3>Ahmed Ben Foulen</h3>
+                            <p>Étudiant en L2 - Informatique</p>
+                        </div>
+                    </div>
+
+                    <div class="profile-details">
+                        <div class="detail-group">
+                            <h4>Informations personnelles</h4>
+                            <p><strong>Prénom:</strong> Ahmed</p>
+                            <p><strong>Nom:</strong> Ben Foulen</p>
+                            <p><strong>Email:</strong> ahmed.benfoulen@isaas.tn</p>
+                            <p><strong>Téléphone:</strong> +216 98 765 432</p>
+                            <p><strong>Adresse:</strong> 123 Rue de la Paix, Tunis</p>
+                        </div>
+
+                        <div class="detail-group">
+                            <h4>Informations académiques</h4>
+                            <p><strong>Niveau d'étude:</strong> L2</p>
+                            <p><strong>Filière:</strong> Informatique</p>
+                            <p><strong>Groupe:</strong> Groupe A</p>
+                            <p><strong>Nombre de cours:</strong> 8</p>
+                            <p><strong>Crédits validés:</strong> 45</p>
+                            <p><strong>Moyenne générale:</strong> 14/20</p>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="btn btn-primary" disabled>Modifier mes informations</button>
+                            <button class="btn btn-secondary" disabled>Changer mon mot de passe</button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 ISAAS - Institut Supérieur d'Administration et d'Audit Scolaire. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    </body>
+</html>
